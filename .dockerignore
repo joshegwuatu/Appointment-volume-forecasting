@@ -1,0 +1,46 @@
+# Git
+.git/
+.gitignore
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+*-venv/
+.appointment-volume-forcasting-venv/
+
+# Python cache
+**/__pycache__/
+**/*.pyc
+
+# Jupyter notebooks
+**/.ipynb_checkpoints/
+**/*.ipynb
+EDA/
+
+# Training data
+data/
+
+# MLflow
+mlruns/
+mlartifacts/
+mlflow.db
+mlflow.db-*
+
+# IDE settings
+.vscode/
+.idea/
+
+# Environment variables and secrets
+.env
+.env.*
+secrets/
+
+# Testing
+tests/
+.pytest_cache/
+
+# Temporary files
+*.log
+*.tmp
