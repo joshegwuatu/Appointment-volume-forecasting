@@ -1,0 +1,15 @@
+artifact_path: models/hillcrest
+flavors:
+  python_function:
+    data: model.statsmodels
+    env: conda.yaml
+    loader_module: mlflow.statsmodels
+    python_version: 3.7.9
+  statsmodels:
+    code: null
+    data: model.statsmodels
+    statsmodels_version: 0.13.5
+mlflow_version: 1.30.1
+model_uuid: b9ec6348ad8b4dde93f045fa4cf5b4f5
+run_id: 0f5cdad952784109bc1f6e855e3f91a8
+utc_time_created: '2026-12-15 03:56:25.221292'

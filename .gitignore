@@ -7,22 +7,16 @@ ENV/
 .appointment-volume-forcasting-venv/
 .appointment-volume-forecasting-venv/
 
-# Python cache and compiled files
+# Python cache
 __pycache__/
 *.py[cod]
-*.pyo
-*.pyd
 *$py.class
 
-# Jupyter Notebook checkpoints
+# Jupyter cache
 .ipynb_checkpoints/
 .ipython/
-profile_default/
 
-# MLflow tracking and generated artifacts
-mlruns/
-mlartifacts/
-mlflow.db
+# MLflow temporary database files
 mlflow.db-shm
 mlflow.db-wal
 mlflow.db-journal
@@ -33,56 +27,28 @@ mlflow.db-journal
 !.env.example
 secrets/
 
-# Python build and distribution files
+# Build files
 build/
 dist/
 *.egg-info/
-.eggs/
-pip-wheel-metadata/
 
 # Testing and coverage
 .pytest_cache/
 .coverage
-.coverage.*
 htmlcov/
 .tox/
 .nox/
 
-# Code analysis and formatting caches
-.mypy_cache/
-.ruff_cache/
-.pytype/
-.pyre/
-
-# IDE and editor settings
+# IDE settings
 .vscode/
 .idea/
-*.swp
-*.swo
 
 # Operating system files
 .DS_Store
 Thumbs.db
 Desktop.ini
 
-# Temporary files and logs
+# Temporary files
 *.tmp
 *.temp
 *.log
-logs/
-
-# Keep project files tracked by default:
-# README.md
-# requirements.txt
-# data/
-# EDA/
-# models/
-# app/
-# tests/
-# Python source files
-# Jupyter notebooks
-# CSV datasets
-# JSON and YAML configuration files
-# Joblib and pickle models
-# Charts and visualisations
-# Dockerfile and Docker Compose files

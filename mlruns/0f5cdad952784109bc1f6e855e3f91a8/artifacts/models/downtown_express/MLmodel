@@ -1,0 +1,15 @@
+artifact_path: models/downtown_express
+flavors:
+  python_function:
+    data: model.statsmodels
+    env: conda.yaml
+    loader_module: mlflow.statsmodels
+    python_version: 3.7.9
+  statsmodels:
+    code: null
+    data: model.statsmodels
+    statsmodels_version: 0.13.5
+mlflow_version: 1.30.1
+model_uuid: 18a69533b3f04d7c93fccc20d8503609
+run_id: 0f5cdad952784109bc1f6e855e3f91a8
+utc_time_created: '2026-12-15 03:56:21.260148'
